@@ -1,0 +1,42 @@
+{
+ "date": "2026-11-22",
+ "day": "Our Lord Jesus Christ, King of the Universe",
+ "color": "white",
+ "memorial": "Solemnity · last Sunday of the Church year",
+ "readings": [
+  {
+   "label": "First Reading",
+   "ref": "Ezekiel 34:11-12, 15-17",
+   "parts": [{"b": "Ezekiel", "c": 34, "v": 11, "ev": 12}, {"b": "Ezekiel", "c": 34, "v": 15, "ev": 17}],
+   "summary": "God promises to shepherd His flock Himself: He will search out the lost, bring back the strays, bind up the injured and heal the sick, and He will judge between one sheep and another."
+  },
+  {
+   "label": "Responsorial Psalm",
+   "ref": "Psalm 23:1-2, 2-3, 5-6",
+   "psalm": true,
+   "response": "The Lord is my shepherd; there is nothing I shall want.",
+   "parts": [{"b": "Psalms", "c": 23, "v": 1, "ev": 3}, {"b": "Psalms", "c": 23, "v": 5, "ev": 6}],
+   "summary": "The Lord leads me beside restful waters, spreads a table before me, and His goodness follows me all my days."
+  },
+  {
+   "label": "Second Reading",
+   "ref": "1 Corinthians 15:20-26, 28",
+   "parts": [{"b": "1 Corinthians", "c": 15, "v": 20, "ev": 26}, {"b": "1 Corinthians", "c": 15, "v": 28, "ev": 28}],
+   "summary": "Christ has been raised, the firstfruits of all who have died. He must reign until every enemy is under His feet, and the last enemy to be destroyed is death; then God will be all in all."
+  },
+  {
+   "label": "Gospel",
+   "ref": "Matthew 25:31-46",
+   "parts": [{"b": "Matthew", "c": 25, "v": 31, "ev": 46}],
+   "summary": "When the Son of Man comes in glory, He will separate the nations like sheep from goats. To those on His right He says: \"I was hungry and you gave me food, thirsty and you gave me drink, a stranger and you welcomed me... Whatever you did for one of the least of my brothers, you did for me.\""
+  }
+ ],
+ "reflection": "On the last Sunday of the Church year, we crown Jesus as King, but look what kind of King He is. In Ezekiel, He's a shepherd who searches for strays and bandages the injured. In Matthew, He hides Himself in the hungry, the sick, the stranger and the prisoner. At the end, He won't ask about our titles or achievements, only: did you notice Me in the least of My brothers? Advent begins next Sunday; as the year closes, ask yourself which of these six works of mercy you could do this week, and do one for Him.",
+ "prayer": "Christ my King, reign in my heart, and help me serve You in the least of Your brothers and sisters.",
+ "saint": {
+  "name": "Christ the King",
+  "story": "Pope Pius XI established the Feast of Christ the King in 1925, in a world shaken by the First World War and by rising ideologies that tried to push God out of public life. He wanted to remind everyone that Jesus' peaceful reign reaches every heart, family and nation. In 1969 the feast was moved to the last Sunday of the Church year, so the whole year of readings ends by looking toward Christ's return in glory. Next Sunday, Advent begins a new year."
+ },
+ "source": "Philippine liturgical calendar (CBCP); readings cross-checked with Manna's year data and published Mass readings for this date",
+ "updated": "2026-11-21T22:04:00Z"
+}
