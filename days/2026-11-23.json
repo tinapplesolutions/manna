@@ -1,0 +1,36 @@
+{
+ "date": "2026-11-23",
+ "day": "Monday of the 34th Week in Ordinary Time",
+ "color": "green",
+ "memorial": "Optional memorials: St. Clement I, Pope and Martyr; St. Columban, Abbot",
+ "readings": [
+  {
+   "label": "First Reading",
+   "ref": "Revelation 14:1-3, 4b-5",
+   "parts": [{"b": "Revelation", "c": 14, "v": 1, "ev": 5}],
+   "summary": "John sees the Lamb standing on Mount Zion with 144,000 who bear His name and His Father's name on their foreheads. They sing a new song before the throne; they follow the Lamb wherever He goes, and no lie is found on their lips."
+  },
+  {
+   "label": "Responsorial Psalm",
+   "ref": "Psalm 24:1bc-2, 3-4ab, 5-6",
+   "psalm": true,
+   "response": "Lord, this is the people that longs to see your face.",
+   "parts": [{"b": "Psalms", "c": 24, "v": 1, "ev": 6}],
+   "summary": "Who may climb the Lord's mountain? Those with clean hands and pure hearts, who seek His face."
+  },
+  {
+   "label": "Gospel",
+   "ref": "Luke 21:1-4",
+   "parts": [{"b": "Luke", "c": 21, "v": 1, "ev": 4}],
+   "summary": "Jesus watches the rich putting their offerings into the Temple treasury, and then a poor widow putting in two small coins. \"This poor widow put in more than all the rest; they gave from their surplus, but she, from her poverty, gave her whole livelihood.\""
+  }
+ ],
+ "reflection": "Jesus was watching what people put into the treasury, and He measured differently than everyone else. The rich gave more coins; the widow gave more of herself. God doesn't count the size of our gifts but the love and trust behind them. Revelation shows the reward: people who follow the Lamb \"wherever He goes,\" with nothing held back. In this last week of the Church year, give God one \"two-coin\" gift: something small that truly costs you, like your time, your pride, or a worry you've been clinging to.",
+ "prayer": "Lord, I don't have much, but I give You all of it; take my two small coins and make them Yours.",
+ "saint": {
+  "name": "St. Clement I",
+  "story": "Clement was one of the first bishops of Rome, leading the Church around the years 88 to 99, only a generation after Sts. Peter and Paul, whom he may have known. His letter to the Christians of Corinth, urging them to end their quarrels and live in humility and peace, is one of the oldest Christian writings outside the New Testament. According to tradition he was exiled to Crimea and martyred by being thrown into the sea with an anchor tied to his neck, which is why he is often shown with an anchor."
+ },
+ "source": "Philippine liturgical calendar (CBCP); readings cross-checked with Manna's year data and published Mass readings for this date",
+ "updated": "2026-11-22T22:04:00Z"
+}
