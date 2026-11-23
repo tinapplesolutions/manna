@@ -1,0 +1,36 @@
+{
+ "date": "2026-11-24",
+ "day": "St. Andrew Dung-Lac and Companions, Martyrs",
+ "color": "red",
+ "memorial": "Memorial",
+ "readings": [
+  {
+   "label": "First Reading",
+   "ref": "Revelation 14:14-19",
+   "parts": [{"b": "Revelation", "c": 14, "v": 14, "ev": 19}],
+   "summary": "John sees one like a Son of Man on a white cloud, with a golden crown and a sharp sickle. An angel cries out that the time to reap has come, for the earth's harvest is ripe, and the earth is harvested."
+  },
+  {
+   "label": "Responsorial Psalm",
+   "ref": "Psalm 96:10, 11-12, 13",
+   "psalm": true,
+   "response": "The Lord comes to judge the earth.",
+   "parts": [{"b": "Psalms", "c": 96, "v": 10, "ev": 13}],
+   "summary": "Let the heavens rejoice and the earth be glad, for the Lord comes to rule the world with justice and truth."
+  },
+  {
+   "label": "Gospel",
+   "ref": "Luke 21:5-11",
+   "parts": [{"b": "Luke", "c": 21, "v": 5, "ev": 11}],
+   "summary": "As people admire the Temple's beautiful stones, Jesus says a day will come when not one stone will be left on another. He warns not to be deceived by those claiming \"the time has come,\" and not to panic at wars, earthquakes and signs: these must happen, but the end is not immediate."
+  }
+ ],
+ "reflection": "Even the Temple, the most beautiful and solid building people knew, would one day fall. Jesus isn't trying to frighten us; He's telling us where not to put our final trust. Buildings, careers and plans can all crumble, but the harvest in Revelation shows that God is still Lord of history. St. Andrew Dung-Lac and the Vietnamese martyrs lost everything the world could take, yet their faith stood firm. When the news is full of wars and disasters, don't panic: hold onto Jesus. Today, entrust one worry about the future to Him in a short prayer.",
+ "prayer": "Lord, when everything around me shakes, keep my heart anchored in You.",
+ "saint": {
+  "name": "St. Andrew Dung-Lac and Companions",
+  "story": "Between the 1600s and the 1800s, tens of thousands of Catholics in Vietnam were killed for their faith during waves of persecution. In 1988 Pope St. John Paul II canonized 117 of them: Vietnamese priests and lay people, together with Spanish and French missionaries. Among them was Fr. Andrew Dung-Lac, a parish priest who was arrested several times, ransomed by his people, and finally beheaded in 1839. Many of these martyrs were tortured and imprisoned yet refused to deny Christ, and the Church in Vietnam remains strong today."
+ },
+ "source": "Philippine liturgical calendar (CBCP); readings cross-checked with Manna's year data and published Mass readings for this date",
+ "updated": "2026-11-23T22:04:00Z"
+}
