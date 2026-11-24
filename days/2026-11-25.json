@@ -1,0 +1,36 @@
+{
+ "date": "2026-11-25",
+ "day": "Wednesday of the 34th Week in Ordinary Time",
+ "color": "green",
+ "memorial": "Optional memorial: St. Catherine of Alexandria, Virgin and Martyr",
+ "readings": [
+  {
+   "label": "First Reading",
+   "ref": "Revelation 15:1-4",
+   "parts": [{"b": "Revelation", "c": 15, "v": 1, "ev": 4}],
+   "summary": "John sees those who have conquered the beast standing beside a sea of glass mixed with fire, holding harps. They sing the song of Moses and of the Lamb: \"Great and wonderful are your works, Lord God almighty; just and true are your ways.\""
+  },
+  {
+   "label": "Responsorial Psalm",
+   "ref": "Psalm 98:1, 2-3ab, 7-8, 9",
+   "psalm": true,
+   "response": "Great and wonderful are all your works, Lord, mighty God!",
+   "parts": [{"b": "Psalms", "c": 98, "v": 1, "ev": 3}, {"b": "Psalms", "c": 98, "v": 7, "ev": 9}],
+   "summary": "Sing a new song to the Lord for His wonders; let the sea, the rivers and the mountains shout for joy before Him."
+  },
+  {
+   "label": "Gospel",
+   "ref": "Luke 21:12-19",
+   "parts": [{"b": "Luke", "c": 21, "v": 12, "ev": 19}],
+   "summary": "Jesus warns that His followers will be arrested and persecuted, even betrayed by family and friends. But He promises to give them words and wisdom no one can resist. \"Not a hair on your head will be destroyed. By your perseverance you will secure your lives.\""
+  }
+ ],
+ "reflection": "Jesus doesn't promise His friends an easy road; He promises His presence on a hard one. \"I will give you words and a wisdom\" is a promise for every difficult conversation we dread. And Revelation shows how the story ends: those who persevered stand by the sea of glass, singing. St. Catherine of Alexandria, remembered today, is said to have defended her faith before the emperor's wisest scholars and won them over. If you're facing a tough talk or a test this week, ask Jesus for His words beforehand, then speak with calm and kindness.",
+ "prayer": "Lord, give me Your words and Your wisdom, and keep me steady to the end.",
+ "saint": {
+  "name": "St. Catherine of Alexandria",
+  "story": "According to ancient tradition, Catherine was a brilliant young noblewoman of Alexandria in Egypt in the early 300s. She is said to have confronted the emperor about persecuting Christians and debated fifty of his best philosophers, many of whom were converted. Condemned to die on a spiked wheel, she saw it break at her touch, and she was then beheaded. Many details of her story are legendary, but she was one of the most beloved saints of the Middle Ages, and she is a patron of students, philosophers and young women."
+ },
+ "source": "Philippine liturgical calendar (CBCP); readings cross-checked with Manna's year data and published Mass readings for this date",
+ "updated": "2026-11-24T22:04:00Z"
+}
