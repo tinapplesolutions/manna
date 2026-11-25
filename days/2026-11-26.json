@@ -1,0 +1,35 @@
+{
+ "date": "2026-11-26",
+ "day": "Thursday of the 34th Week in Ordinary Time",
+ "color": "green",
+ "readings": [
+  {
+   "label": "First Reading",
+   "ref": "Revelation 18:1-2, 21-23; 19:1-3, 9a",
+   "parts": [{"b": "Revelation", "c": 18, "v": 1, "ev": 2}, {"b": "Revelation", "c": 18, "v": 21, "ev": 23}, {"b": "Revelation", "c": 19, "v": 1, "ev": 3}, {"b": "Revelation", "c": 19, "v": 9, "ev": 9}],
+   "summary": "An angel announces that Babylon, the great city of pride and corruption, has fallen; no music or lamplight will be found in her again. Heaven rejoices with \"Alleluia!\" and an angel says, \"Blessed are those who have been called to the wedding feast of the Lamb.\""
+  },
+  {
+   "label": "Responsorial Psalm",
+   "ref": "Psalm 100:1b-2, 3, 4, 5",
+   "psalm": true,
+   "response": "Blessed are they who are called to the wedding feast of the Lamb.",
+   "parts": [{"b": "Psalms", "c": 100, "v": 1, "ev": 5}],
+   "summary": "Serve the Lord with gladness and enter His gates with thanksgiving, for His kindness endures forever."
+  },
+  {
+   "label": "Gospel",
+   "ref": "Luke 21:20-28",
+   "parts": [{"b": "Luke", "c": 21, "v": 20, "ev": 28}],
+   "summary": "Jesus foretells Jerusalem's destruction and signs in the sun, moon and stars that will terrify the nations. Then the Son of Man will come in a cloud with power and great glory. \"When these things begin to happen, stand up and raise your heads, because your redemption is at hand.\""
+  }
+ ],
+ "reflection": "These last readings of the Church year can sound frightening: cities falling, signs in the sky, nations in distress. But Jesus ends with the opposite of fear: \"Stand up and raise your heads, because your redemption is at hand.\" For those who love Him, the end isn't a disaster; it's a wedding feast, and we're on the guest list. Every Mass is a small taste of that feast, which is why the priest says, \"Blessed are those called to the supper of the Lamb.\" This Sunday Advent begins: lift your head, and start getting your heart ready for His coming.",
+ "prayer": "Lord Jesus, when I'm afraid, help me stand up and lift my head, for You are coming to save us.",
+ "saint": {
+  "name": "St. Leonard of Port Maurice",
+  "story": "Leonard (1676–1751) was an Italian Franciscan friar and one of the most famous preachers of his time, giving hundreds of parish missions across Italy for over forty years. He loved the Passion of Christ and set up the Stations of the Cross in more than 570 places, including the Colosseum in Rome, where it still stands as a reminder of the martyrs. He also promoted devotion to the Sacred Heart, the Blessed Sacrament and the Immaculate Conception. He was canonized in 1867."
+ },
+ "source": "Philippine liturgical calendar (CBCP); readings cross-checked with Manna's year data and published Mass readings for this date",
+ "updated": "2026-11-25T22:04:00Z"
+}
