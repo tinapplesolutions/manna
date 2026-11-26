@@ -1,0 +1,35 @@
+{
+ "date": "2026-11-27",
+ "day": "Friday of the 34th Week in Ordinary Time",
+ "color": "green",
+ "readings": [
+  {
+   "label": "First Reading",
+   "ref": "Revelation 20:1-4, 11-21:2",
+   "parts": [{"b": "Revelation", "c": 20, "v": 1, "ev": 4}, {"b": "Revelation", "c": 20, "v": 11, "ev": 15}, {"b": "Revelation", "c": 21, "v": 1, "ev": 2}],
+   "summary": "An angel binds the dragon, the ancient serpent, and the faithful reign with Christ. The dead are judged by their deeds, and death itself is destroyed. Then John sees a new heaven and a new earth, and the holy city, the new Jerusalem, coming down from God, prepared as a bride adorned for her husband."
+  },
+  {
+   "label": "Responsorial Psalm",
+   "ref": "Psalm 84:3, 4, 5-6a, 8a",
+   "psalm": true,
+   "response": "Here God lives among his people.",
+   "parts": [{"b": "Psalms", "c": 84, "v": 3, "ev": 6}, {"b": "Psalms", "c": 84, "v": 8, "ev": 8}],
+   "summary": "My soul longs for the courts of the Lord; even the sparrow finds a home near His altar."
+  },
+  {
+   "label": "Gospel",
+   "ref": "Luke 21:29-33",
+   "parts": [{"b": "Luke", "c": 21, "v": 29, "ev": 33}],
+   "summary": "Jesus says: when you see the fig tree sprouting leaves, you know summer is near. In the same way, when you see these signs, know that God's Kingdom is near. \"Heaven and earth will pass away, but my words will not pass away.\""
+  }
+ ],
+ "reflection": "Revelation saves its most beautiful picture for the end: not destruction, but a new heaven and a new earth, a city coming down like a bride on her wedding day. God's last word is not \"the end\" but \"new.\" Jesus teaches us to read the signs like a farmer watching a fig tree: new leaves mean summer is coming. And whatever passes away, His words never will. On this second-to-last day of the Church year, choose one word of Jesus to carry into Advent, and let it be the steady thing in a changing world.",
+ "prayer": "Lord, make all things new in me; let Your words be my firm ground when everything else passes away.",
+ "saint": {
+  "name": "Our Lady of the Miraculous Medal",
+  "story": "On November 27, 1830, in a convent chapel on Rue du Bac in Paris, the Virgin Mary appeared to a young Daughter of Charity, St. Catherine Labouré. Mary showed her a medal with the words \"O Mary, conceived without sin, pray for us who have recourse to thee,\" and asked that it be made and spread, promising great graces to those who wear it with faith. So many conversions and healings followed that people began calling it the \"Miraculous Medal.\" Catherine kept the secret for decades, quietly serving the elderly until her death in 1876."
+ },
+ "source": "Philippine liturgical calendar (CBCP); readings cross-checked with Manna's year data and published Mass readings for this date",
+ "updated": "2026-11-26T22:04:00Z"
+}
