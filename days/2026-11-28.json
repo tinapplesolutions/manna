@@ -1,0 +1,36 @@
+{
+ "date": "2026-11-28",
+ "day": "Saturday of the 34th Week in Ordinary Time",
+ "color": "green",
+ "memorial": "Optional memorial: The Blessed Virgin Mary on Saturday · last day of the Church year",
+ "readings": [
+  {
+   "label": "First Reading",
+   "ref": "Revelation 22:1-7",
+   "parts": [{"b": "Revelation", "c": 22, "v": 1, "ev": 7}],
+   "summary": "John is shown the river of life, clear as crystal, flowing from the throne of God and of the Lamb. The tree of life grows on its banks, bearing fruit every month, with leaves that heal the nations. There will be no more night, for the Lord God will be their light. \"Behold, I am coming soon.\""
+  },
+  {
+   "label": "Responsorial Psalm",
+   "ref": "Psalm 95:1-2, 3-5, 6-7ab",
+   "psalm": true,
+   "response": "Marana tha! Come, Lord Jesus!",
+   "parts": [{"b": "Psalms", "c": 95, "v": 1, "ev": 7}],
+   "summary": "Come, let us sing joyfully to the Lord and bow down before Him, for He is our God and we are His people."
+  },
+  {
+   "label": "Gospel",
+   "ref": "Luke 21:34-36",
+   "parts": [{"b": "Luke", "c": 21, "v": 34, "ev": 36}],
+   "summary": "Jesus warns: don't let your hearts grow heavy with carousing, drunkenness and the anxieties of daily life, or that day will catch you by surprise like a trap. \"Be vigilant at all times and pray,\" so you may stand before the Son of Man."
+  }
+ ],
+ "reflection": "The Church year ends where the Bible ends: a river of life, a tree whose leaves heal the nations, no more night, and Jesus saying, \"I am coming soon.\" Our answer is one of the oldest Christian prayers, \"Marana tha! Come, Lord Jesus!\" Jesus' warning is gentle but real: hearts can grow heavy not only with sin but with ordinary worries. Tomorrow Advent begins, a fresh start. Tonight, set down one worry before God, and pray \"Come, Lord Jesus\" three times slowly before you sleep.",
+ "prayer": "Marana tha! Come, Lord Jesus, and find my heart awake and waiting.",
+ "saint": {
+  "name": "St. James of the Marches",
+  "story": "James of the Marches (1394–1476) was born in the Marche region of Italy and studied law before becoming a Franciscan friar. A close companion of St. John of Capistrano, he spent some forty years preaching across Italy, Germany, Hungary, Bosnia and beyond, calling people back to God and promoting peace between quarreling cities. He founded monasteries and charitable lending houses to protect the poor from loan sharks. He lived simply and prayed much, and was canonized in 1726."
+ },
+ "source": "Philippine liturgical calendar (CBCP); readings cross-checked with Manna's year data and published Mass readings for this date",
+ "updated": "2026-11-27T22:04:00Z"
+}
