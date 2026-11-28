@@ -1,0 +1,42 @@
+{
+ "date": "2026-11-29",
+ "day": "1st Sunday of Advent",
+ "color": "violet",
+ "memorial": "A new Church year begins (Year B)",
+ "readings": [
+  {
+   "label": "First Reading",
+   "ref": "Isaiah 63:16b-17, 19b; 64:2-7",
+   "parts": [{"b": "Isaiah", "c": 63, "v": 16, "ev": 17}, {"b": "Isaiah", "c": 63, "v": 19, "ev": 19}, {"b": "Isaiah", "c": 64, "v": 2, "ev": 7}],
+   "summary": "\"Oh, that you would rend the heavens and come down!\" The prophet admits that the people have wandered and become like withered leaves. Yet he prays with trust: \"You, Lord, are our Father; we are the clay and you the potter; we are all the work of your hands.\""
+  },
+  {
+   "label": "Responsorial Psalm",
+   "ref": "Psalm 80:2-3, 15-16, 18-19",
+   "psalm": true,
+   "response": "Lord, make us turn to you; let us see your face and we shall be saved.",
+   "parts": [{"b": "Psalms", "c": 80, "v": 2, "ev": 3}, {"b": "Psalms", "c": 80, "v": 15, "ev": 16}, {"b": "Psalms", "c": 80, "v": 18, "ev": 19}],
+   "summary": "Shepherd of Israel, rouse your power and come to save us; care for this vine your right hand has planted."
+  },
+  {
+   "label": "Second Reading",
+   "ref": "1 Corinthians 1:3-9",
+   "parts": [{"b": "1 Corinthians", "c": 1, "v": 3, "ev": 9}],
+   "summary": "Paul thanks God for the grace given to the Corinthians in Christ: they lack no spiritual gift as they wait for the revelation of our Lord Jesus. God is faithful, and He will keep them firm to the end."
+  },
+  {
+   "label": "Gospel",
+   "ref": "Mark 13:33-37",
+   "parts": [{"b": "Mark", "c": 13, "v": 33, "ev": 37}],
+   "summary": "\"Be watchful! Be alert! You do not know when the time will come.\" Jesus compares it to a man who travels abroad, leaves his servants in charge, and tells the gatekeeper to stay awake. \"What I say to you, I say to all: Watch!\""
+  }
+ ],
+ "reflection": "Happy new Church year! Advent opens with an honest prayer: \"Oh, that you would tear open the heavens and come down!\" Isaiah admits we've wandered, yet calls God our Father and the potter, and us the clay He is still shaping. Jesus gives Advent its one-word theme: \"Watch!\" Not anxious watching, but the alert, hopeful waiting of a family expecting someone they love. For these four weeks, choose one simple habit, like lighting an Advent candle at dinner, a short evening prayer, or one less hour on the phone, to make room for Christ's coming.",
+ "prayer": "Lord, You are our Father and we are the clay; shape us this Advent, and keep us watching for You.",
+ "saint": {
+  "name": "Bl. Denis of the Nativity and Bl. Redemptus of the Cross",
+  "story": "Denis (born Pierre Berthelot, 1600–1638) was a French navigator and mapmaker who sailed the Indian Ocean before becoming a Discalced Carmelite in Goa, India. Redemptus (Thomas Rodrigues da Cunha) was a Portuguese soldier who became a Carmelite lay brother. In 1638 both joined a diplomatic mission to the Sultanate of Aceh in Sumatra. They were arrested and, after refusing to give up their faith, were killed on November 29, 1638. They were beatified in 1900, martyrs of Southeast Asia not far from our own islands."
+ },
+ "source": "Philippine liturgical calendar (CBCP); readings cross-checked with Manna's year data and published Mass readings for this date",
+ "updated": "2026-11-28T22:04:00Z"
+}
