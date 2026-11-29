@@ -919,16 +919,51 @@ async function loadStudy(kind, b) {
   while (studyCache.size > 2) studyCache.delete(studyCache.keys().next().value);
   return d;
 }
+/* Plain-language explanations (written for Manna from Haydock, Lapide, Aquinas and the Church Fathers) */
+let explainIdx = null;
+async function loadExplainIdx() {
+  if (explainIdx) return explainIdx;
+  try { const r = await fetch('data/explain/index.json'); if (r.ok) explainIdx = await r.json(); } catch {}
+  return explainIdx || { v: 0, books: [] };
+}
+const EXPLAIN_PARTS = [['h', "What's happening"], ['m', 'What it means'], ['l', 'For your life']];
 async function openStudy() {
   const r = selRange(), b = sel.b, c = sel.c, label = refLabel(b, c, r.v, r.ev);
   const s = sheet(`<h3>Go deeper · ${esc(label)}</h3><div id="studyBody"><div class="spinner"></div></div>`);
   s.querySelector('.panel').classList.add('tall');
   const text = await selectedText();
+  const idx = await loadExplainIdx();
+  const hasEx = idx.books.includes(b);
+  const ex = hasEx ? await loadStudy('explain', b) : null;
+  const inP = (p, v) => (c > p.c || (c === p.c && v >= p.v)) && (c < p.ec || (c === p.ec && v <= p.ev));
+  const passages = (ex || []).filter(p => r.list.some(v => inP(p, v)));
+  let html = `<div class="card" style="margin-top:0"><p class="scripture" style="margin:0">${esc(text)}</p></div>`;
+  if (passages.length) {
+    passages.forEach((p, i) => {
+      html += `<div class="explain"><div class="exhead"><div><div class="eyebrow">${esc(refLabel(b, p.c, p.v, p.c === p.ec ? p.ev : null))}${p.c !== p.ec ? '–' + p.ec + ':' + p.ev : ''}</div>
+        <h4 class="extitle">${esc(p.t)}</h4></div><button class="btn ghost exlisten" data-say="${i}">🔊 Listen</button></div>`;
+      for (const [k, h] of EXPLAIN_PARTS) html += `<h5 class="exlabel">${h}</h5><p class="extext">${esc(p[k])}</p>`;
+      html += `<h5 class="exlabel">Pray</h5><p class="prayer">${esc(p.p)}</p></div>`;
+    });
+  } else if (ex) html += `<p class="muted small">No explanation for these exact verses yet.</p>`;
+  else html += `<div class="note"><b>Plain-language explanations are coming to ${esc(BOOKS[b].n)}.</b><br><span class="small">Ready now: ${idx.books.map(i => esc(BOOKS[i].n)).join(', ') || 'none yet'}.</span></div>`;
+  html += `<details class="origsrc"><summary>Original sources <span class="muted small">Church Fathers & cross-references ▾</span></summary><div id="origBody"><div class="spinner"></div></div></details>`;
+  if (passages.length) html += `<p class="muted small" style="margin-top:14px">Explanations written for Manna in plain English, drawing on the Haydock Commentary (1859), Cornelius à Lapide, St. Thomas Aquinas and the Church Fathers.</p>`;
+  const body = $('#studyBody', s); if (!body) return;
+  body.innerHTML = html;
+  body.querySelectorAll('[data-say]').forEach(btn => btn.onclick = () => {
+    const p = passages[+btn.dataset.say];
+    speak([p.t + '.', ...EXPLAIN_PARTS.map(([k, h]) => h + '. ' + p[k]), 'Let us pray. ' + p.p], p.t);
+  });
+  const det = $('.origsrc', s);
+  det.addEventListener('toggle', () => { if (det.open && !det.dataset.loaded) { det.dataset.loaded = 1; renderOrig(s, b, c, r); } });
+}
+async function renderOrig(s, b, c, r) {
   const hasCatena = b >= 46 && b <= 49, hasXref = !['Tobit', 'Judith', 'Wisdom', 'Sirach', 'Baruch', '1 Maccabees', '2 Maccabees'].includes(BOOKS[b].n);
   const [catena, xref] = await Promise.all([hasCatena ? loadStudy('catena', b) : null, hasXref ? loadStudy('xref', b) : null]);
-  let html = `<div class="card" style="margin-top:0"><p class="scripture" style="margin:0">${esc(text)}</p></div>`;
+  let html = '';
   // Church Fathers
-  html += `<h4 class="eyebrow" style="margin:18px 0 6px">Church Fathers · Catena Aurea</h4>`;
+  html += `<h4 class="eyebrow" style="margin:12px 0 6px">Church Fathers · Catena Aurea</h4>`;
   const notes = [];
   if (catena) for (const [start, list] of Object.entries(catena)) {
     const [sc, sv] = start.split(':').map(Number); if (sc !== c) continue;
@@ -948,19 +983,19 @@ async function openStudy() {
   if (xref) for (const v of r.list) for (const x of (xref[`${c}:${v}`] || [])) {
     const k = x.join(','); if (!seen.has(k)) { seen.add(k); refs.push(x); }
   }
-  if (!refs.length) html += `<p class="muted small">No cross-references for these verses.${['Tobit', 'Judith', 'Wisdom', 'Sirach', 'Baruch', '1 Maccabees', '2 Maccabees'].includes(BOOKS[b].n) ? ' (The cross-reference collection does not cover this book.)' : ''}</p>`;
+  if (!refs.length) html += `<p class="muted small">No cross-references for these verses.${hasXref ? '' : ' (The cross-reference collection does not cover this book.)'}</p>`;
   else refs.slice(0, 16).forEach((x, i) => {
     html += `<div class="xref"><button class="xref-btn" data-x="${i}"><b>${esc(refLabel(x[0], x[1], x[2], x[1] === x[3] ? x[4] : null))}</b><span class="muted small">Show text ▾</span></button><div class="xtext" id="xt${i}"></div></div>`;
   });
   html += `<p class="muted small" style="margin-top:16px">Church Fathers: Catena Aurea of St. Thomas Aquinas (public domain). Cross-references: OpenBible.info (CC-BY).</p>`;
-  const body = $('#studyBody', s); if (!body) return;
+  const body = $('#origBody', s); if (!body) return;
   body.innerHTML = html;
   body.querySelectorAll('[data-more]').forEach(btn => btn.onclick = () => { $('#ft' + btn.dataset.more, s).classList.remove('clamp'); btn.remove(); });
   body.querySelectorAll('[data-x]').forEach(btn => btn.onclick = async () => {
     const x = refs[+btn.dataset.x], box = $('#xt' + btn.dataset.x, s);
     if (box.innerHTML) { box.innerHTML = ''; return; }
     const ec = x[3], ev = x[4];
-    const vs = await versesFor({ b: BOOKS[x[0]].n, c: x[1], v: x[2], ec, ev: ec === x[1] ? ev : ev }, true).catch(() => []);
+    const vs = await versesFor({ b: BOOKS[x[0]].n, c: x[1], v: x[2], ec, ev }, true).catch(() => []);
     box.innerHTML = (vs.length ? versesHTML(vs.slice(0, 12)) : '<p class="muted small">Text not available.</p>') +
       `<button class="btn ghost" style="min-height:40px;margin:6px 0 10px" data-open="1">Open in Bible ›</button>`;
     $('[data-open]', box).onclick = () => { s.remove(); go('bible', { b: x[0], c: x[1], v: x[2] }); };
@@ -1178,10 +1213,24 @@ async function ensureOffline() {
   const reg = await navigator.serviceWorker.ready; if (!reg.active) return;
   if (st[settings.trans] !== 'done') reg.active.postMessage({ type: 'download', key: settings.trans, cache: 'manna-bible-v1', urls: BOOKS.map((b, i) => `data/${settings.trans}/${i}.json`) });
   else if (st.study !== 'done') reg.active.postMessage({ type: 'download', key: 'study', cache: 'manna-study-v1', urls: STUDY_FILES() });
+  else {   // plain-language explanations: re-save whenever a new set is published
+    let idx = null;
+    try { const res = await fetch('data/explain/index.json', { cache: 'no-cache' }); if (res.ok) idx = await res.json(); } catch {}
+    if (idx && idx.books.length && st.explainV !== idx.v) {
+      st.explainPending = idx.v; store.set('offline', st);
+      reg.active.postMessage({ type: 'download', key: 'explain', cache: 'manna-explain', refresh: true, urls: idx.books.map(i => `data/explain/${i}.json`) });
+    }
+  }
 }
 /* ---------- updates: banner when a new version is ready; "What's new" after updating ---------- */
-const APP_VERSION = 'v10';
+const APP_VERSION = 'v11';
 const WHATS_NEW = {
+  v11: { title: "What's new in Manna", items: [
+    'Go deeper now explains the verse in plain English: What\'s happening, What it means, For your life, and a short prayer.',
+    'Ready now for the Book of Job, all 42 chapters. Wisdom, Proverbs, Sirach and Ecclesiastes are coming next.',
+    'Tap 🔊 Listen to hear the explanation read aloud.',
+    'The older Church Father notes and cross-references are still there, under "Original sources".'],
+    next: ['Try it: open Job, tap any verse, then tap Go deeper.'] },
   v10: { title: "What's new in Manna", items: [
     'Keep today\'s reflection: under the Reflection on Today, tap ★ Save to keep it in Saved → Reflections, with its readings and date.',
     'Or tap + Personal Reflection to quote it and write your own thoughts or prayer below. It goes to Saved → ✎ Personal.'],
@@ -1270,8 +1319,9 @@ if ('serviceWorker' in navigator) {
       const st = store.get('offline', {});
       st[m.key + '_n'] = m.done;
       if (m.type === 'dl-done' && m.ok) st[m.key] = 'done';
+      if (m.type === 'dl-done' && m.ok && m.key === 'explain') st.explainV = st.explainPending;
       store.set('offline', st); updateOffStat();
-      if (m.type === 'dl-done' && m.ok && m.key !== 'study') ensureOffline();  // Bible done -> study notes next
+      if (m.type === 'dl-done' && m.ok && m.key !== 'explain') ensureOffline();  // Bible -> study notes -> explanations
     }
   });
 }

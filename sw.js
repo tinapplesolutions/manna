@@ -1,10 +1,11 @@
 /* Manna service worker: app works offline; Bible books cached; daily readings fetched fresh when online. */
-const VERSION = 'manna-v10';
+const VERSION = 'manna-v11';
 const SHELL = ['./', 'index.html', 'app.js', 'search-worker.js', 'manifest.webmanifest', 'data/books.json', 'data/year.json', 'data/vmap.json', 'data/prayers.json', 'data/votd.json', 'armory.js', 'art.js',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png'];
 const BIBLE = 'manna-bible-v1';
 const DAYS = 'manna-days';
 const STUDY = 'manna-study-v1';
+const EXPLAIN = 'manna-explain';
 
 self.addEventListener('install', e => {
   // Fetch fresh copies (bypass the browser's short-term cache). Wait for the user to tap "Update" before switching.
@@ -24,6 +25,7 @@ self.addEventListener('fetch', e => {
   const path = url.pathname;
   if (/\/data\/(cpdv|drc)\/\d+\.json$/.test(path)) { e.respondWith(cacheFirst(e.request, BIBLE)); return; }
   if (/\/data\/(xref|catena)\/\d+\.json$/.test(path)) { e.respondWith(cacheFirst(e.request, STUDY)); return; }
+  if (/\/data\/explain\//.test(path)) { e.respondWith(networkFirst(e.request, EXPLAIN)); return; }
   if (/\/days\//.test(path)) { e.respondWith(networkFirst(e.request, DAYS)); return; }
   e.respondWith(staleWhileRevalidate(e.request, VERSION));
 });
@@ -66,8 +68,8 @@ self.addEventListener('message', e => {
     for (let i = 0; i < m.urls.length; i++) {
       const url = new URL(m.urls[i], self.registration.scope).href;
       try {
-        if (!(await c.match(url))) {
-          const res = await fetch(url);
+        if (m.refresh || !(await c.match(url))) {
+          const res = await fetch(url, m.refresh ? { cache: 'no-cache' } : undefined);
           if (!res.ok) throw 0;
           await c.put(url, res);
         }
