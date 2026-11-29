@@ -1,0 +1,33 @@
+{
+ "date": "2026-11-30",
+ "day": "Saint Andrew, Apostle",
+ "color": "red",
+ "memorial": "Feast",
+ "readings": [
+  {
+   "label": "First Reading",
+   "ref": "Romans 10:9-18",
+   "parts": [{"b": "Romans", "c": 10, "v": 9, "ev": 18}],
+   "summary": "If you confess with your lips that Jesus is Lord and believe in your heart that God raised Him from the dead, you will be saved. But how can people believe without hearing, and hear without someone preaching? \"How beautiful are the feet of those who bring the good news!\""
+  },
+  {
+   "label": "Responsorial Psalm",
+   "ref": "Psalm 19:8, 9, 10, 11",
+   "psalm": true,
+   "response": "The judgments of the Lord are true, and all of them are just.",
+   "parts": [{"b": "Psalms", "c": 19, "v": 8, "ev": 11}],
+   "summary": "God's law is perfect and refreshes the soul; His word is more precious than gold and sweeter than honey."
+  },
+  {
+   "label": "Gospel",
+   "ref": "Matthew 4:18-22",
+   "parts": [{"b": "Matthew", "c": 4, "v": 18, "ev": 22}],
+   "summary": "Walking by the Sea of Galilee, Jesus sees two brothers, Simon Peter and Andrew, casting their nets. \"Come after me, and I will make you fishers of men.\" At once they leave their nets and follow Him, and James and John do the same, leaving their boat and their father."
+  }
+ ],
+ "reflection": "On the second day of Advent, the Church celebrates Andrew, the fisherman who left his nets \"at once.\" Andrew is remembered for bringing people to Jesus: first his own brother Peter, later the boy with the five loaves, and the Greeks who wanted to see Jesus. Paul asks today, \"How can they hear without someone to preach?\" Most of us won't preach from a pulpit, but like Andrew we can say, \"Come and see.\" This week, invite one person to something that brings them closer to Christ: a Mass, a Simbang Gabi, a prayer, or simply a kind word about your faith.",
+ "prayer": "Lord, give me Andrew's quick yes, and make me bring others to You.",
+ "saint": {"name": "St. Andrew, Apostle", "story": "Andrew was a fisherman from Bethsaida and a disciple of John the Baptist. When John pointed to Jesus as the Lamb of God, Andrew followed Him, then ran to tell his brother Simon, \"We have found the Messiah!\" That's why the Eastern Church calls him the \"First-Called.\" Tradition says he preached around the Black Sea and Greece and was crucified at Patras on an X-shaped cross, preaching to the crowd for two days as he hung there. He is patron of Scotland, Greece, Russia and fishermen."},
+ "source": "Philippine liturgical calendar (CBCP); readings cross-checked with published Mass readings for this date",
+ "updated": "2026-11-29T22:05:00Z"
+}
