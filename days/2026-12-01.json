@@ -1,0 +1,32 @@
+{
+ "date": "2026-12-01",
+ "day": "Tuesday of the 1st Week of Advent",
+ "color": "violet",
+ "readings": [
+  {
+   "label": "First Reading",
+   "ref": "Isaiah 11:1-10",
+   "parts": [{"b": "Isaiah", "c": 11, "v": 1, "ev": 10}],
+   "summary": "A shoot will sprout from the stump of Jesse, and the Spirit of the Lord will rest on him: wisdom, understanding, counsel, strength, knowledge and fear of the Lord. He will judge the poor with justice, and in his kingdom the wolf will live with the lamb, and a little child will lead them."
+  },
+  {
+   "label": "Responsorial Psalm",
+   "ref": "Psalm 72:1-2, 7-8, 12-13, 17",
+   "psalm": true,
+   "response": "Justice shall flourish in his time, and fullness of peace for ever.",
+   "parts": [{"b": "Psalms", "c": 72, "v": 1, "ev": 2}, {"b": "Psalms", "c": 72, "v": 7, "ev": 8}, {"b": "Psalms", "c": 72, "v": 12, "ev": 13}, {"b": "Psalms", "c": 72, "v": 17, "ev": 17}],
+   "summary": "The promised king rescues the poor who cry out and has pity on the weak, and his name will be blessed forever."
+  },
+  {
+   "label": "Gospel",
+   "ref": "Luke 10:21-24",
+   "parts": [{"b": "Luke", "c": 10, "v": 21, "ev": 24}],
+   "summary": "Jesus rejoices in the Holy Spirit and thanks the Father for hiding these things from the wise and revealing them to the childlike. Then He tells His disciples: \"Blessed are the eyes that see what you see,\" because prophets and kings longed to see it and did not."
+  }
+ ],
+ "reflection": "Isaiah pictures something that sounds impossible: a wolf and a lamb resting together, a child playing safely near a snake's den. That's the peace the Messiah brings, and it starts in hearts before it reaches the world. In the Gospel, Jesus is full of joy because God shows Himself to the \"childlike,\" not to those who think they know it all. Advent is an invitation to become small again: to wonder, to trust, to ask simply. Today, notice one ordinary blessing you'd normally rush past, and thank God for it like a child would.",
+ "prayer": "Father, give me a childlike heart that sees Your gifts and rejoices in them.",
+ "saint": {"name": "St. Charles de Foucauld", "story": "Charles (1858–1916) was a wealthy French cavalry officer who lived for pleasure and lost his faith. Exploring Morocco, he was struck by the prayer of Muslims, and back in Paris he returned to God after a confession in 1886. He became a hermit in the Sahara, living among the Tuareg people as a \"universal brother,\" praying before the Blessed Sacrament and serving his neighbors with simple kindness. He was killed outside his hermitage on December 1, 1916, and was canonized in 2022. His famous Prayer of Abandonment begins: \"Father, I abandon myself into your hands.\""},
+ "source": "Philippine liturgical calendar (CBCP); readings cross-checked with published Mass readings for this date",
+ "updated": "2026-11-30T22:05:00Z"
+}
