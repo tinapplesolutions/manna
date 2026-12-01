@@ -1,0 +1,32 @@
+{
+ "date": "2026-12-02",
+ "day": "Wednesday of the 1st Week of Advent",
+ "color": "violet",
+ "readings": [
+  {
+   "label": "First Reading",
+   "ref": "Isaiah 25:6-10a",
+   "parts": [{"b": "Isaiah", "c": 25, "v": 6, "ev": 10}],
+   "summary": "On His holy mountain, the Lord will prepare a rich feast for all peoples. He will destroy death forever and wipe away the tears from every face. On that day they will say, \"This is our God; we looked to Him, and He saved us!\""
+  },
+  {
+   "label": "Responsorial Psalm",
+   "ref": "Psalm 23:1-3a, 3b-4, 5, 6",
+   "psalm": true,
+   "response": "I shall live in the house of the Lord all the days of my life.",
+   "parts": [{"b": "Psalms", "c": 23, "v": 1, "ev": 6}],
+   "summary": "The Lord is my shepherd: He leads me to green pastures, walks with me through the dark valley, and sets a table before me."
+  },
+  {
+   "label": "Gospel",
+   "ref": "Matthew 15:29-37",
+   "parts": [{"b": "Matthew", "c": 15, "v": 29, "ev": 37}],
+   "summary": "On a mountain by the Sea of Galilee, crowds bring Jesus the lame, the blind and the sick, and He heals them all. Moved with pity because the people have been with Him three days without food, He takes seven loaves and a few fish, gives thanks, and feeds them all, with seven baskets left over."
+  }
+ ],
+ "reflection": "Isaiah dreams of a great feast on a mountain where God wipes away every tear, and in the Gospel Jesus makes that dream real on a hillside in Galilee. He doesn't just teach the crowd; He notices that they're hungry and tired. He starts with what the disciples have, only seven loaves and a few fish, and it becomes more than enough. That's how God often works in our lives too: He takes the little we offer and multiplies it. Today, offer Him something small, your time, a skill, a little money, a kind word, and trust Him to do the rest.",
+ "prayer": "Lord, here is my little; bless it and make it enough for those around me.",
+ "saint": {"name": "Bl. Rafał Chyliński", "story": "Rafał (1694–1741) was a Polish soldier who left the army to become a Franciscan friar. He was known for his deep prayer, his love of music (he played the harp, lute and mandolin during services), and above all his care for the poor. During a famine and plague in Kraków, he gave away food and clothing and nursed the sick with his own hands. People called him a \"father of the poor.\" He was beatified in 1991."},
+ "source": "Philippine liturgical calendar (CBCP); readings cross-checked with published Mass readings for this date",
+ "updated": "2026-12-01T22:05:00Z"
+}
