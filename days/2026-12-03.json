@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-03",
+ "day": "Thursday of the 1st Week of Advent",
+ "color": "white",
+ "memorial": "Memorial of St. Francis Xavier, Priest",
+ "readings": [
+  {
+   "label": "First Reading",
+   "ref": "Isaiah 26:1-6",
+   "parts": [{"b": "Isaiah", "c": 26, "v": 1, "ev": 6}],
+   "summary": "A song of a strong city whose gates open to a faithful nation. \"Trust in the Lord forever, for the Lord is an eternal Rock.\" God humbles the proud city and lifts up the feet of the poor."
+  },
+  {
+   "label": "Responsorial Psalm",
+   "ref": "Psalm 118:1, 8-9, 19-21, 25-27a",
+   "psalm": true,
+   "response": "Blessed is he who comes in the name of the Lord.",
+   "parts": [{"b": "Psalms", "c": 118, "v": 1, "ev": 1}, {"b": "Psalms", "c": 118, "v": 8, "ev": 9}, {"b": "Psalms", "c": 118, "v": 19, "ev": 21}, {"b": "Psalms", "c": 118, "v": 25, "ev": 27}],
+   "summary": "It is better to take refuge in the Lord than to trust in people or princes; open the gates and let us give Him thanks."
+  },
+  {
+   "label": "Gospel",
+   "ref": "Matthew 7:21, 24-27",
+   "parts": [{"b": "Matthew", "c": 7, "v": 21, "ev": 21}, {"b": "Matthew", "c": 7, "v": 24, "ev": 27}],
+   "summary": "\"Not everyone who says 'Lord, Lord' will enter the kingdom, but the one who does the Father's will.\" Whoever hears Jesus' words and acts on them is like a wise man who built his house on rock: the rain, floods and winds came, and it stood firm. The one who hears but doesn't act built on sand, and his house collapsed."
+  }
+ ],
+ "reflection": "Isaiah calls God \"an eternal Rock,\" and Jesus tells us how to build on that rock: not just by hearing His words but by doing them. Storms come to every house, the wise and the foolish alike; the difference is the foundation. Today's saint, Francis Xavier, built on that rock and carried the Gospel all the way to India, Japan and our corner of Asia. He didn't only talk about faith; he walked thousands of miles to live it. Pick one thing Jesus asks that you already know but haven't done yet, and do it today.",
+ "prayer": "Lord, my Rock, make me a doer of Your word and not only a hearer.",
+ "saint": {"name": "St. Francis Xavier", "story": "Francis Xavier (1506–1552) was a brilliant, ambitious young Spaniard studying in Paris when his roommate, Ignatius of Loyola, kept asking him: \"What does it profit a man to gain the whole world and lose his soul?\" Francis gave his life to Christ and became one of the first Jesuits. He sailed to India, then to the Moluccas and Japan, baptizing many thousands and teaching children the faith with songs. He died on an island off the coast of China, waiting for a way into the mainland. He is patron of the missions, and his work in Asia helped prepare the way for the faith in our part of the world."},
+ "source": "Philippine liturgical calendar (CBCP); readings cross-checked with published Mass readings for this date",
+ "updated": "2026-12-02T22:05:00Z"
+}
