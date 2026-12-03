@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-04",
+ "day": "Friday of the 1st Week of Advent",
+ "color": "violet",
+ "memorial": "Optional memorial of St. John Damascene, Priest and Doctor",
+ "readings": [
+  {
+   "label": "First Reading",
+   "ref": "Isaiah 29:17-24",
+   "parts": [{"b": "Isaiah", "c": 29, "v": 17, "ev": 24}],
+   "summary": "In a little while, Lebanon will become a garden. On that day the deaf will hear, the blind will see out of darkness, and the lowly will rejoice in the Lord. Those who wandered will come to understanding."
+  },
+  {
+   "label": "Responsorial Psalm",
+   "ref": "Psalm 27:1, 4, 13-14",
+   "psalm": true,
+   "response": "The Lord is my light and my salvation.",
+   "parts": [{"b": "Psalms", "c": 27, "v": 1, "ev": 1}, {"b": "Psalms", "c": 27, "v": 4, "ev": 4}, {"b": "Psalms", "c": 27, "v": 13, "ev": 14}],
+   "summary": "Whom should I fear? I ask only to dwell in the Lord's house; wait for the Lord with courage."
+  },
+  {
+   "label": "Gospel",
+   "ref": "Matthew 9:27-31",
+   "parts": [{"b": "Matthew", "c": 9, "v": 27, "ev": 31}],
+   "summary": "Two blind men follow Jesus, crying, \"Son of David, have pity on us!\" Jesus asks, \"Do you believe that I can do this?\" They answer, \"Yes, Lord,\" and He touches their eyes: \"Let it be done for you according to your faith.\" Their eyes are opened."
+  }
+ ],
+ "reflection": "Isaiah promised a day when the blind would see, and in today's Gospel it happens: two blind men follow Jesus, shouting for mercy. Before He heals them, Jesus asks a simple, piercing question: \"Do you believe that I can do this?\" He asks us the same thing about whatever we're carrying, a worry, a broken relationship, a habit we can't shake. Their \"Yes, Lord\" opened the door to the miracle. Today, name one area where you need Jesus to open your eyes, and tell Him plainly, \"Yes, Lord, I believe You can.\"",
+ "prayer": "Son of David, have pity on me; open my eyes, for I believe You can.",
+ "saint": {"name": "St. John Damascene", "story": "John (c. 675–749) grew up in Damascus, Syria, where his father served as a high official under the Muslim caliph, and John held that post after him. He later left it all to become a monk near Jerusalem. When a Byzantine emperor began destroying holy images, John wrote powerful defenses of icons: since God became man in Jesus and could be seen, we may picture Him. He also wrote beautiful hymns still sung in the Eastern Church and a summary of the faith that shaped theology for centuries. He is a Doctor of the Church."},
+ "source": "Philippine liturgical calendar (CBCP); readings cross-checked with published Mass readings for this date",
+ "updated": "2026-12-03T22:05:00Z"
+}
