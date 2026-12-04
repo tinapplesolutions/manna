@@ -1,0 +1,32 @@
+{
+ "date": "2026-12-05",
+ "day": "Saturday of the 1st Week of Advent",
+ "color": "violet",
+ "readings": [
+  {
+   "label": "First Reading",
+   "ref": "Isaiah 30:19-21, 23-26",
+   "parts": [{"b": "Isaiah", "c": 30, "v": 19, "ev": 21}, {"b": "Isaiah", "c": 30, "v": 23, "ev": 26}],
+   "summary": "You will weep no more; the Lord will answer as soon as He hears your cry. Your Teacher will no longer hide, and a voice behind you will say, \"This is the way; walk in it.\" He will send rain for your seed, and on the day He binds up His people's wounds, the light will shine seven times brighter."
+  },
+  {
+   "label": "Responsorial Psalm",
+   "ref": "Psalm 147:1-2, 3-4, 5-6",
+   "psalm": true,
+   "response": "Blessed are all who wait for the Lord.",
+   "parts": [{"b": "Psalms", "c": 147, "v": 1, "ev": 6}],
+   "summary": "The Lord heals the brokenhearted and binds up their wounds; He counts the stars and lifts up the lowly."
+  },
+  {
+   "label": "Gospel",
+   "ref": "Matthew 9:35–10:1, 5a, 6-8",
+   "parts": [{"b": "Matthew", "c": 9, "v": 35, "ev": 38}, {"b": "Matthew", "c": 10, "v": 1, "ev": 1}, {"b": "Matthew", "c": 10, "v": 5, "ev": 8}],
+   "summary": "Jesus travels through towns and villages, teaching and healing. Seeing the crowds troubled and abandoned like sheep without a shepherd, His heart is moved: \"The harvest is abundant but the laborers are few.\" He sends out the Twelve to heal and proclaim the Kingdom: \"Without cost you have received; without cost you are to give.\""
+  }
+ ],
+ "reflection": "Isaiah promises a God who answers \"as soon as He hears your cry\" and a gentle voice behind us saying, \"This is the way; walk in it.\" In the Gospel, that same tender heart looks at the tired, scattered crowds and is moved with pity. But Jesus doesn't only feel compassion; He sends His friends to share it. \"Without cost you have received; without cost you are to give.\" Think of one gift God has given you freely, your time, patience, a talent, and give some of it away today to someone who looks tired or alone.",
+ "prayer": "Lord, You gave to me freely; make me generous with what I have received.",
+ "saint": {"name": "St. Sabbas", "story": "Sabbas (439–532) was born in Cappadocia (in today's Turkey) and became a monk as a boy. He later lived as a hermit in a cave in the desert near Jerusalem. So many men came to learn prayer from him that he founded a great monastery, the Mar Saba, on the cliffs above the Kidron Valley. Monks have lived and prayed there almost without a break for about 1,500 years. Even in old age, Sabbas walked to Constantinople to defend the faith and to plead with the emperor for the poor."},
+ "source": "Philippine liturgical calendar (CBCP); readings cross-checked with published Mass readings for this date",
+ "updated": "2026-12-04T22:05:00Z"
+}
