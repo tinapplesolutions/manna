@@ -1,0 +1,38 @@
+{
+ "date": "2026-12-06",
+ "day": "2nd Sunday of Advent",
+ "color": "violet",
+ "readings": [
+  {
+   "label": "First Reading",
+   "ref": "Isaiah 40:1-5, 9-11",
+   "parts": [{"b": "Isaiah", "c": 40, "v": 1, "ev": 5}, {"b": "Isaiah", "c": 40, "v": 9, "ev": 11}],
+   "summary": "\"Comfort, give comfort to my people.\" A voice cries out: in the desert prepare the way of the Lord; every valley will be filled in and every mountain made low. Like a shepherd, God feeds His flock and carries the lambs close to His heart."
+  },
+  {
+   "label": "Responsorial Psalm",
+   "ref": "Psalm 85:9-10, 11-12, 13-14",
+   "psalm": true,
+   "response": "Lord, let us see your kindness, and grant us your salvation.",
+   "parts": [{"b": "Psalms", "c": 85, "v": 9, "ev": 14}],
+   "summary": "Kindness and truth will meet; justice and peace will kiss, and the Lord will prepare the way for His steps."
+  },
+  {
+   "label": "Second Reading",
+   "ref": "2 Peter 3:8-14",
+   "parts": [{"b": "2 Peter", "c": 3, "v": 8, "ev": 14}],
+   "summary": "With the Lord, one day is like a thousand years. He isn't slow; He is patient, wanting everyone to come to repentance. So while we wait for new heavens and a new earth, let us be found at peace, spotless and blameless."
+  },
+  {
+   "label": "Gospel",
+   "ref": "Mark 1:1-8",
+   "parts": [{"b": "Mark", "c": 1, "v": 1, "ev": 8}],
+   "summary": "The Gospel of Jesus Christ begins with John the Baptist in the desert, dressed in camel's hair and eating locusts and wild honey. Crowds come to confess their sins and be baptized. John points beyond himself: \"One mightier than I is coming after me. I have baptized you with water; he will baptize you with the Holy Spirit.\""
+  }
+ ],
+ "reflection": "Today God's first word is \"Comfort, give comfort to my people,\" and then: \"Prepare the way of the Lord.\" John the Baptist doesn't decorate; he clears the road. Advent asks the same of us: fill in the valleys (where we've neglected prayer or people) and level the mountains (pride, grudges, the things we've made bigger than God). Peter reminds us that God's delay is not slowness but patience; He's giving us time. Choose one \"mountain\" to bring down this week, maybe through Confession before Christmas.",
+ "prayer": "Lord, clear a straight path in my heart, and come carry me close to Yours.",
+ "saint": {"name": "St. Nicholas of Myra", "story": "Nicholas (died c. 343) was bishop of Myra, in today's Turkey. He is famous for secret generosity: the best-known story tells of him tossing bags of gold through a poor man's window at night so his three daughters would have dowries and be saved from a life of misery. He defended the faith at a time of persecution and cared for sailors, children and the poor. His feast is normally celebrated today, but this year the Sunday of Advent takes its place. His gift-giving legend is the root of Santa Claus."},
+ "source": "Philippine liturgical calendar (CBCP); readings cross-checked with published Mass readings for this date",
+ "updated": "2026-12-05T22:05:00Z"
+}
