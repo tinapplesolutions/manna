@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-07",
+ "day": "Monday of the 2nd Week of Advent",
+ "color": "white",
+ "memorial": "Memorial of St. Ambrose, Bishop and Doctor",
+ "readings": [
+  {
+   "label": "First Reading",
+   "ref": "Isaiah 35:1-10",
+   "parts": [{"b": "Isaiah", "c": 35, "v": 1, "ev": 10}],
+   "summary": "The desert will bloom with joy. \"Strengthen the weak hands; say to the fearful: Be strong, fear not! Your God is coming to save you.\" The blind will see, the lame will leap like a deer, and a holy highway will lead God's people home with everlasting joy."
+  },
+  {
+   "label": "Responsorial Psalm",
+   "ref": "Psalm 85:9ab, 10, 11-12, 13-14",
+   "psalm": true,
+   "response": "Our God will come to save us!",
+   "parts": [{"b": "Psalms", "c": 85, "v": 9, "ev": 14}],
+   "summary": "The Lord proclaims peace to His people; His salvation is near to those who fear Him."
+  },
+  {
+   "label": "Gospel",
+   "ref": "Luke 5:17-26",
+   "parts": [{"b": "Luke", "c": 5, "v": 17, "ev": 26}],
+   "summary": "Friends carry a paralyzed man to Jesus, but the crowd blocks the door, so they climb onto the roof and lower him through the tiles. Seeing their faith, Jesus says, \"Your sins are forgiven,\" then shows His authority by healing him: \"Rise, pick up your stretcher, and go home.\" Everyone is amazed: \"We have seen incredible things today.\""
+  }
+ ],
+ "reflection": "Isaiah tells the fearful, \"Be strong, fear not! Your God is coming,\" and in the Gospel we see what that looks like. A paralyzed man can't reach Jesus on his own, so his friends carry him, and when the door is blocked, they tear open the roof. Jesus heals him \"seeing their faith,\" the faith of his friends. Our prayers and efforts can carry someone to Jesus who can't get there alone. Today, pray by name for someone who is stuck, and if you can, do one practical thing to help them.",
+ "prayer": "Lord, make me a friend who carries others to You, and heal what is stuck in me.",
+ "saint": {"name": "St. Ambrose", "story": "Ambrose (c. 340–397) was the Roman governor of Milan, not even baptized yet, when he went to calm a riot over the choice of a new bishop. The crowd began shouting, \"Ambrose for bishop!\" Within a week he was baptized, ordained and made bishop. He gave his wealth to the poor, preached so beautifully that he helped convert St. Augustine, wrote hymns still sung today, and stood up fearlessly even to emperors. He is a Doctor of the Church."},
+ "source": "Philippine liturgical calendar (CBCP); readings cross-checked with published Mass readings for this date",
+ "updated": "2026-12-06T22:05:00Z"
+}
